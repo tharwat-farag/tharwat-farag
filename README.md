@@ -111,7 +111,28 @@ An end-to-end business operations intelligence platform that integrates retail a
 
 ---
 
-### 2. B.Laban Retail Customer & Sales Analytics Platform
+### 2. StreamSight — Real-Time Streaming & Cloud Observability Platform
+
+**Technologies:** Apache Kafka, Apache Flink, Python, ClickHouse, MinIO, Apache Iceberg, Apache Airflow, FastAPI, Next.js, TypeScript, Docker, Vercel
+
+An end-to-end streaming data engineering and observability platform designed to ingest, process, store, and explore application telemetry across logs, metrics, and distributed traces.
+
+- Built an event-driven ingestion pipeline using Apache Kafka and Python.
+- Implemented stream processing with Apache Flink to transform and prepare telemetry events.
+- Stored and queried observability data in ClickHouse, with MinIO and Apache Iceberg supporting the lakehouse storage layer.
+- Integrated Apache Airflow for workflow orchestration and pipeline operations.
+- Developed a FastAPI data-serving layer with endpoints for overview analytics, logs, metrics, traces, services, data quality, and pipeline health.
+- Built a Next.js and TypeScript observability dashboard with dedicated views for Metrics Explorer, Logs Explorer, Distributed Tracing, Services Monitoring, Pipeline Health, and Data Quality.
+- Added reliability and data-quality safeguards, including duplicate visibility, regression tests, and accurate handling of sparse time-series gaps.
+- Deployed the public dashboard and API on Vercel. The public deployment currently uses a read-only static demo snapshot; the live streaming infrastructure runs in the local Docker environment.
+
+🔗 **[View StreamSight on GitHub](https://github.com/tharwat-farag/StreamSight)**  
+🌐 **[Live Dashboard Demo](https://stream-sight.vercel.app)**  
+📘 **[API Documentation](https://streamsight-api-sooty.vercel.app/docs)**
+
+---
+
+### 3. B.Laban Retail Customer & Sales Analytics Platform
 
 **Technologies:** PySpark, Microsoft Fabric, Delta Lake, SQL, pytest
 
@@ -129,7 +150,7 @@ An end-to-end retail data project demonstrating how raw transaction data can be 
 
 ---
 
-### 3. RetailFlow — Supply Chain & Inventory Data Engineering
+### 4. RetailFlow — Supply Chain & Inventory Data Engineering
 
 **Technologies:** Python, PostgreSQL, Docker, SQL, ETL, Data Quality Testing
 
@@ -147,7 +168,7 @@ A hands-on Data Engineering portfolio project designed around retail supply chai
 
 ---
 
-### 4. SQL Server Data Warehouse & SSIS ETL Pipeline
+### 5. SQL Server Data Warehouse & SSIS ETL Pipeline
 
 **Technologies:** SQL Server, SSIS, Star Schema, SSAS, SSRS
 
@@ -160,7 +181,7 @@ A hands-on Data Engineering portfolio project designed around retail supply chai
 
 ---
 
-### 5. Apache Airflow ETL Pipeline
+### 6. Apache Airflow ETL Pipeline
 
 **Technologies:** Apache Airflow, Python, Docker, Astronomer
 
@@ -205,6 +226,7 @@ Focused on developing practical skills in data engineering, Python, SQL, data tr
 - Building reliable and testable ETL/ELT pipelines
 - Microsoft Fabric and modern data platform architecture
 - Data quality, validation, and pipeline observability
+- Event streaming, real-time processing, and cloud observability platforms
 - Dimensional modeling and analytical data warehouses
 - Retail data engineering and business-ready datasets
 - Scalable and maintainable data processing workflows
